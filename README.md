@@ -6,7 +6,7 @@ O objetivo é desenvolver minha lógica de programação, consolidar os fundamen
 
 ## Organização do repositório
 
-Os exercícios estão em [`src/exercicios`](src/exercicios), numerados na ordem em que avancei nos estudos. As explicações das soluções ficam no README da mesma pasta.
+Os exercícios estão em [`src/exercicios`](src/exercicios), numerados na ordem em que avancei nos estudos.
 
 ## Tecnologias e ferramentas
 
